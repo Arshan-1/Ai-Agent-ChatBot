@@ -26,7 +26,7 @@ agent=create_agent(
 print(st.session_state.memory)
 
 
-st.subheader("Ai Search Bot")
+st.subheader("AI QNA CHAT BOT")
 
 for message in st.session_state.history:
     role = message["role"]
