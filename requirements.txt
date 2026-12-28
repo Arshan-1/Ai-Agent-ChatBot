@@ -1,0 +1,13 @@
+langchain
+langchain-google-genai
+langchain-openai
+langchain-anthropic
+dotenv
+load_dotenv
+streamlit
+pydantic
+pydantic-settings
+langchain-ollama
+langchain-groq
+langchain-community
+langgraph
